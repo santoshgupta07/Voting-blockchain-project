@@ -1,0 +1,9 @@
+# Ignore root OS files
+.DS_Store
+Thumbs.db
+
+# Ignore subfolder build dependencies
+pollchain/contracts/**/target
+pollchain/frontend/node_modules
+pollchain/frontend/dist
+pollchain/frontend/.env
